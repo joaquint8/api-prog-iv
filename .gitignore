@@ -6,3 +6,7 @@
 /vendor/
 composer.phar
 .vscode
+
+#funcionamiento Xampp
+.env
+index.php
